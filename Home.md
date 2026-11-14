@@ -8,10 +8,6 @@ This wiki contains the full documentation, guides, and examples.
 
 * **[Installation](Installation)** — How to install YTL in VS Code.
 * **[Syntax Basics](Syntax-Basics)** — Learn indentation, comments, and data types.
-* **[Inheritance & Realms](Inheritance-and-Realms)** — The core feature that replaces code duplication.
-* **[Attach & ECS](Attach-and-ECS)** — How to compose entities from components.
-* **[Native Types](Native-Types)** — IPv4, CIDR, Vectors, RGBA, and Ranges.
-* **[LSP Features](LSP-Features)** — Diagnostics, Hover, and Interactive Inheritance.
 
 ## Quick Example
 
