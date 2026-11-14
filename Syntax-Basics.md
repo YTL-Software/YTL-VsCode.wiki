@@ -1,3 +1,16 @@
+## Table of Contents
+1. [Blocks and Indentation](#1-blocks-and-indentation)
+2. [Comments](#2-comments)
+3. [Inheritance](#3-inheritance-multiple)
+4. [Realms](#4-realms-environment-overlays)
+5. [Attach (ECS)](#5-attach-ecs-composition)
+6. [Const](#6-const-immutability)
+7. [References & Interpolation](#7-references--interpolation)
+8. [Native Types](#8-native-types)
+9. [Include](#9-include)
+
+---
+
 YTL uses **indentation** (like Python or YAML) to define structure. There are no curly braces for blocks, only for inheritance and arrays.
 
 ## 1. Blocks and Indentation
