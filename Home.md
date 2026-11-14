@@ -7,7 +7,7 @@ This wiki contains the full documentation, guides, and examples.
 ## Navigation
 
 * **[Installation](Installation)** — How to install YTL in VS Code.
-* **[Syntax Basics](Syntax-Basics)** — Learn indentation, comments, and data types.
+* **[Syntax Basics](Syntax-Basics)** — Full language guide: indentation, inheritance, Realm, Attach, Const, native types (IPv4, Ranges, Vectors), and more.
 
 ## Quick Example
 
