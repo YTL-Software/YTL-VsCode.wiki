@@ -19,7 +19,6 @@ Warrior{Character}:
     Realm "Hardcore":
         health 50
 ```
-
 ## 🛠️ Implementations & Parsers
 
 YTL is designed to be easily integrated into any game engine or backend. 
