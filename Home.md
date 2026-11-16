@@ -26,14 +26,15 @@ YTL is designed to be easily integrated into any game engine or backend.
 ### Language Tooling (LSP)
 | Tool | Status | Repository | Notes |
 | :--- | :--- | :--- | :--- |
-| **VS Code Extension** | ✅ Released | [YTL](https://github.com/YTL-Software/YTL) | Syntax highlighting & LSP client. |
+| **VS Code Extension** | ✅ Released | [YTL-VsCode](https://github.com/YTL-Software/YTL-VsCode) | Syntax highlighting & LSP client. |
+| **YTL (Core & CLI)** | 📅 Planned (v0.5.0) | The main compiler and CLI tool for converting YTL to JSON/YAML/XML. |
 
 ### Game Engine SDKs (Parsers)
 *Libraries to load `.ytl` files directly into your game or application.*
 
 | Language | Status | Repository | Notes |
 | :--- | :--- | :--- | :--- |
-| **C#** | 🚧 Planned | *Coming soon* | For Unity / Godot integration. |
+| **C#** | ✅ Released | [YTL C#](https://github.com/YTL-Software/YTL-CSharp) | For Unity / Godot integration. |
 | **C++** | ❌ Not started | N/A | For Unreal Engine / custom engines. |
 | **C** | ❌ Not started | N/A | For embedded systems. |
 | **Rust** | 🚧 Planned | *Coming soon* | For Bevy / custom Rust engines. |
