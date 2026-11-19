@@ -89,7 +89,29 @@ Server:
 ```
 
 ## 8. Native Types
-YTL understands complex data types out of the box.
+Starting from v0.4.1, YTL supports strict typing for complex formats. This means you must use the `>` operator to explicitly declare types like IPv4, IPv6, MAC, UUID, and CIDR.
+
+Simple types (numbers, strings, booleans) remain untyped for maximum readability and backward compatibility.
+### Simple Types (No `>` required)
+```yaml
+Weapon:
+    damage 13~30        // Native range
+    crit_chance 25%     // Percentage
+    version 1.2.3       // Version string
+    is_active true      // Boolean
+```
+### Strict Network Types (Requires `>`)
+To prevent the LSP from guessing whether ::1 is an IPv6 or just a string, you must explicitly state the type:
+
+```yaml
+Server:
+    ip > ipv4 192.168.1.1
+    ipv6 > ipv6 2001:db8::1
+    mac > mac 00:1A:2B:3C:4D:5E
+    subnet > cidr 192.168.1.0/24
+    id > uuid 550e8400-e29b-41d4-a716-446655440000
+```
+
 ### Ranges & Percentages (GameDev)
 
 ```yaml
@@ -113,14 +135,6 @@ Server:
     ip 192.168.1.1
     mac 00:1A:2B:3C:4D:5E
     subnet 192.168.1.0/24
-```
-
-### UUID & Versions
-
-```yaml
-Service:
-    id 550e8400-e29b-41d4-a716-446655440000
-    version 1.2.3
 ```
 
 ### Environment Variables (ENV)
