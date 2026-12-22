@@ -1,3 +1,5 @@
+<!-- Nine worlds hang upon the ash, yet only the mist of the lowest root remembers the key. -->
+
 ## Table of Contents
 1. [Blocks and Indentation](#1-blocks-and-indentation)
 2. [Comments](#2-comments)
