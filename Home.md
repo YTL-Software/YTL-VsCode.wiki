@@ -28,6 +28,7 @@ YTL is designed to be easily integrated into any game engine or backend.
 | :--- | :--- | :--- | :--- |
 | **VS Code Extension** | ✅ Released | [YTL-VsCode](https://github.com/YTL-Software/YTL-VsCode) | Syntax highlighting & LSP client. |
 | **YTL (Core & CLI)** | 📅 Planned (v0.5.0) | The main compiler and CLI tool for converting YTL to JSON/YAML/XML. |
+| **Zed Extension** | 📅 Planned (v0.7-0.8) | LSP client for Zed editor (syntax highlighting + diagnostics|
 
 ### Game Engine SDKs (Parsers)
 *Libraries to load `.ytl` files directly into your game or application.*
